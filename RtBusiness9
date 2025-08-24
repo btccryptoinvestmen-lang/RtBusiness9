@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RTbusiness — İnvvotiv Sahibkarlar Akademiyası</title>
+  <meta name="description" content="RTbusiness | İnvvotiv Sahibkarlar Akademiyası — Onlayn biznes, reklam və ticarət üzrə peşəkar təlimlər." />
+  <link rel="preconnect" href="https://cdn.tailwindcss.com">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Minimal animasiya */
+    .fade-in{animation:fade .6s ease both} @keyframes fade{from{opacity:0;transform:translateY(6px)}}
+  </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900">
+
+  <!-- Header / Nav -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-zinc-200">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="h-9 w-9 rounded-xl bg-black text-white grid place-items-center font-bold">RT</div>
+        <div class="leading-tight">
+          <div class="font-semibold tracking-tight">RTbusiness</div>
+          <div class="text-xs text-zinc-500">İnvvotiv Sahibkarlar Akademiyası</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#courses" class="hover:text-black">Kurslar</a>
+        <a href="#about" class="hover:text-black">Haqqımızda</a>
+        <a href="#contact" class="hover:text-black">Əlaqə</a>
+      </nav>
+      <a href="#contact" class="px-3 py-2 rounded-xl bg-black text-white text-sm">Müraciət</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-white">
+    <div class="max-w-6xl mx-auto px-4 py-12 md:py-16 grid md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-5 fade-in">
+        <span class="inline-flex items-center text-[11px] font-medium uppercase tracking-wide bg-black text-white px-3 py-1 rounded-full">Portal üslubunda təlim platforması</span>
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">
+          Onlayn <span class="underline decoration-4 decoration-black underline-offset-4">biznes təlimləri</span> ilə nəticəyə fokuslan
+        </h1>
+        <p class="text-zinc-600 text-lg">RTbusiness — satış, e-ticarət, reklam və kripto ticarəti üzrə sistemli proqramlar.</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="#courses" class="px-5 py-3 rounded-xl bg-black text-white font-semibold text-sm text-center">Kurslara bax</a>
+          <a href="#contact" class="px-5 py-3 rounded-xl border border-zinc-300 font-semibold text-sm text-center">Pulsuz məsləhət</a>
+        </div>
+      </div>
+      <div class="fade-in">
+        <div class="aspect-video rounded-2xl bg-zinc-100 border border-zinc-200 grid place-items-center text-zinc-500">
+          <div class="text-sm">Promo video üçün yer (opsional)</div>
+        </div>
+        <div class="mt-3 text-xs text-zinc-500">7 gün geri-ödəmə zəmanəti · Real layihə tapşırıqları</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses / Portal grid -->
+  <section id="courses" class="py-12 md:py-16 bg-zinc-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-end justify-between">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-extrabold">Kurslar & Təlim Proqramları</h2>
+          <p class="text-zinc-600">Aşağıdan proqramı seç və detalları aç.</p>
+        </div>
+      </div>
+
+      <div class="mt-8 grid md:grid-cols-2 gap-6">
+
+        <!-- Kurs 1 -->
+        <article class="bg-white rounded-2xl border border-zinc-200 p-5 fade-in">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h3 class="text-xl font-bold">YouTube MASTER — YouTube biznesi üzrə təlim proqramı!</h3>
+            <span class="text-xs rounded-full bg-black text-white px-2 py-1">149 AZN (200 AZN)</span>
+          </div>
+          <div class="mt-1 text-xs text-zinc-500">Sayta yüklənmə: 2023-03-30 10:41</div>
+          <p class="mt-4 text-zinc-700">
+            Dərslər hazır videolardan ibarətdir. Alış tamamlandıqdan sonra video linklər e-poçtla göndərilir və bu linklərdən yükləyə bilirsiniz.
+          </p>
+
+          <details class="mt-4 group">
+            <summary class="cursor-pointer select-none text-sm font-semibold inline-flex items-center gap-2">Mövzular siyahısı <span class="text-zinc-400 group-open:rotate-90">›</span></summary>
+            <ul class="mt-3 list-disc pl-6 text-sm text-zinc-700 space-y-1">
+              <li>YouTube biznesinin qurulması (xüsusi metod ilə)</li>
+              <li>Videoların ABŞ auditoriyasına göstərilməsi metodu</li>
+              <li>Tez inkişaf üçün istifadə olunan servislər</li>
+              <li>İdeyalar və qazancı artıran parametrlər</li>
+              <li>YouTube Shorts ilə gəlir</li>
+              <li>Montaj və professional hazırlıq</li>
+              <li>AdSense qoşulması, vergi və bank hesabı</li>
+              <li>Onlayn komandanın qurulması və s.</li>
+            </ul>
+          </details>
+
+          <div class="mt-4 p-3 rounded-xl bg-zinc-100 text-xs text-zinc-600">
+            <strong>Diqqət:</strong> E-poçtunuza dərslər gələn gündən etibarən
+            <strong>30 gün</strong> ərzində linklərdən yükləyib özünüzdə saxlamağınız mütləqdir.
+          </div>
+
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a href="#contact" class="px-4 py-2 rounded-xl bg-black text-white text-sm font-semibold">Müraciət et</a>
+            <a href="#contact" class="px-4 py-2 rounded-xl border border-zinc-300 text-sm font-semibold">Sual ver</a>
+          </div>
+        </article>
+
+        <!-- Kurs 2 -->
+        <article class="bg-white rounded-2xl border border-zinc-200 p-5 fade-in">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h3 class="text-xl font-bold">Shopify TARGETING — İri həcmli satış reklamları (900 AZN)</h3>
+            <span class="text-xs rounded-full bg-black text-white px-2 py-1">900 AZN</span>
+          </div>
+          <div class="mt-1 text-xs text-zinc-500">Sayta yüklənmə: 2023-05-12 20:25</div>
+          <p class="mt-4 text-zinc-700">
+            Shopify mağazaları üçün yüksək dönüşümlü hədəfləmə və reklam strukturları. (Detalları bizə göndərdikcə bu bölməni genişləndirəcəyəm.)
+          </p>
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a href="#contact" class="px-4 py-2 rounded-xl bg-black text-white text-sm font-semibold">Müraciət et</a>
+            <a href="#contact" class="px-4 py-2 rounded-xl border border-zinc-300 text-sm font-semibold">Sual ver</a>
+          </div>
+        </article>
+
+        <!-- Kurs 3 -->
+        <article class="bg-white rounded-2xl border border-zinc-200 p-5 fade-in">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h3 class="text-xl font-bold">AMAZON FBA KURSU — eTicarət Biznesinin Qurulması</h3>
+            <span class="text-xs rounded-full bg-black text-white px-2 py-1">499 AZN</span>
+          </div>
+          <div class="mt-1 text-xs text-zinc-500">Sayta yüklənmə: 2023-08-18 20:10</div>
+          <p class="mt-4 text-zinc-700">
+            9 sektor video dərslik; həftəlik təqdimat. Gizli Facebook qrupuna daimi üzvlük və canlı yayımlar.
+            Kiçik, orta və yüksək büdcələr üçün ayrıca metodikalar.
+          </p>
+
+          <details class="mt-4 group">
+            <summary class="cursor-pointer select-none text-sm font-semibold inline-flex items-center gap-2">Mövzular siyahısı <span class="text-zinc-400 group-open:rotate-90">›</span></summary>
+            <ul class="mt-3 list-disc pl-6 text-sm text-zinc-700 space-y-1">
+              <li>AMAZON biznes modelləri, Private Label FBA tələbləri</li>
+              <li>USA şirkət, bank hesabı, qeydiyyat</li>
+              <li>Məhsul araşdırması, sifariş və anbara çatdırılma</li>
+              <li>Listing, satış strategiyaları və marketinq həlləri</li>
+              <li>Qazancın nağdlaşdırılması və iri satışlara keçid</li>
+            </ul>
+          </details>
+
+          <div class="mt-4 p-3 rounded-xl bg-zinc-100 text-xs text-zinc-600">
+            <strong>Diqqət:</strong> E-poçtunuza dərslər gələn gündən etibarən
+            <strong>30 gün</strong> ərzində linklərdən yükləyib özünüzdə saxlamağınız mütləqdir.
+          </div>
+
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a href="#contact" class="px-4 py-2 rounded-xl bg-black text-white text-sm font-semibold">Müraciət et</a>
+            <a href="#contact" class="px-4 py-2 rounded-xl border border-zinc-300 text-sm font-semibold">Sual ver</a>
+          </div>
+        </article>
+
+        <!-- Kurs 4 -->
+        <article class="bg-white rounded-2xl border border-zinc-200 p-5 fade-in">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h3 class="text-xl font-bold">Crypto-BOT ilə Birja Ticarəti Kursu</h3>
+            <span class="text-xs rounded-full bg-black text-white px-2 py-1">799 AZN</span>
+          </div>
+          <div class="mt-1 text-xs text-zinc-500">Sayta yüklənmə: 2024-01-24 14:40</div>
+          <p class="mt-4 text-zinc-700">
+            Öz kripto-botlarınızı yaradıb Binance, ByBit, OKX, Huobi, Gate, BingX və s. birjalara qoşaraq 24/7 ticarəti avtomatlaşdırma.
+            Yeni başlayan və təcrübəlilər üçün uyğun proqram.
+          </p>
+
+          <details class="mt-4 group">
+            <summary class="cursor-pointer select-none text-sm font-semibold inline-flex items-center gap-2">Üstünlüklər <span class="text-zinc-400 group-open:rotate-90">›</span></summary>
+            <ul class="mt-3 list-disc pl-6 text-sm text-zinc-700 space-y-1">
+              <li>Avtomatlaşdırma: 24/7 işləyən sistem</li>
+              <li>Emosiyasız icra: insan xətasını azaldır</li>
+              <li>Sürət və multi-taskinq</li>
+              <li>Risklərin azaldılması və səmərəlilik</li>
+            </ul>
+          </details>
+
+          <div class="mt-4 p-3 rounded-xl bg-zinc-100 text-xs text-zinc-600">
+            <strong>Diqqət:</strong> E-poçtunuza dərslər gələn gündən etibarən
+            <strong>30 gün</strong> ərzində linklərdən yükləyib özünüzdə saxlamağınız mütləqdir.
+          </div>
+
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a href="#contact" class="px-4 py-2 rounded-xl bg-black text-white text-sm font-semibold">Müraciət et</a>
+            <a href="#contact" class="px-4 py-2 rounded-xl border border-zinc-300 text-sm font-semibold">Sual ver</a>
+          </div>
+        </article>
+
+        <!-- Kurs 5 -->
+        <article class="bg-white rounded-2xl border border-zinc-200 p-5 fade-in">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <h3 class="text-xl font-bold">Elliott Dalğaları üzrə Birja Ticarəti — “Rəqəmsal Tacir”</h3>
+            <span class="text-xs rounded-full bg-black text-white px-2 py-1">1599 AZN</span>
+          </div>
+          <div class="mt-1 text-xs text-zinc-500">Sayta yüklənmə: 2025-02-20 15:43</div>
+          <p class="mt-4 text-zinc-700">
+            Video dərslər formatında risk idarəetməsi, struktur ticarəti, Fibonacci, qabaqcıl kripto strategiyaları və praktiki icra.
+            Telegram qrupuna daimi dəvət.
+          </p>
+
+          <details class="mt-4 group">
+            <summary class="cursor-pointer select-none text-sm font-semibold inline-flex items-center gap-2">Proqram mövzuları <span class="text-zinc-400 group-open:rotate-90">›</span></summary>
+            <ul class="mt-3 list-disc pl-6 text-sm text-zinc-700 space-y-1">
+              <li>Dalğaların təyin edilməsi, Fibonacci səviyyələri</li>
+              <li>Strukturlar üzrə ticarət, risk idarəetməsi</li>
+              <li>Birjalarda qeydiyyat və terminallar</li>
+            </ul>
+          </details>
+
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a href="#contact" class="px-4 py-2 rounded-xl bg-black text-white text-sm font-semibold">Müraciət et</a>
+            <a href="#contact" class="px-4 py-2 rounded-xl border border-zinc-300 text-sm font-semibold">Sual ver</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-12 md:py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl md:text-3xl font-extrabold">RTbusiness haqqında</h2>
+        <p class="mt-4 text-zinc-700">
+          RTbusiness | İnvvotiv Sahibkarlar Akademiyası — Azərbaycanda onlayn sahibkarlığın inkişafına yönəlmiş
+          praktik təlim və resurs platformasıdır. Missiyamız: real nəticələr verən, ölçülə bilən sistemlər qurmaq.
+        </p>
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <div class="p-4 rounded-xl bg-zinc-100 text-center">
+          <div class="text-2xl font-extrabold">1,200+</div>
+          <div class="text-xs text-zinc-500">Məzun</div>
+        </div>
+        <div class="p-4 rounded-xl bg-zinc-100 text-center">
+          <div class="text-2xl font-extrabold">350+</div>
+          <div class="text-xs text-zinc-500">Layihə</div>
+        </div>
+        <div class="p-4 rounded-xl bg-zinc-100 text-center">
+          <div class="text-2xl font-extrabold">4.9/5</div>
+          <div class="text-xs text-zinc-500">Məmnuniyyət</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-12 md:py-16 bg-zinc-50">
+    <div class="max-w-3xl mx-auto px-4">
+      <div class="bg-white rounded-2xl border border-zinc-200 p-6">
+        <h2 class="text-2xl font-extrabold">Əlaqə & Müraciət</h2>
+        <p class="mt-2 text-zinc-600 text-sm">Formu doldurun — sizə ən qısa zamanda geri dönüş edək.</p>
+
+        <form action="mailto:EMAIL@DOMAIN" method="POST" class="mt-6 grid gap-3">
+          <input class="w-full rounded-xl border border-zinc-300 p-3" type="text" name="name" placeholder="Ad Soyad" required />
+          <input class="w-full rounded-xl border border-zinc-300 p-3" type="email" name="email" placeholder="E-poçt" required />
+          <input class="w-full rounded-xl border border-zinc-300 p-3" type="tel" name="phone" placeholder="Telefon" />
+          <textarea class="w-full rounded-xl border border-zinc-300 p-3" name="message" rows="4" placeholder="Maraqlandığınız kurs və sualınız"></textarea>
+          <button class="mt-2 px-5 py-3 rounded-xl bg-black text-white font-semibold" type="submit">Göndər</button>
+        </form>
+
+        <div class="mt-4 text-sm text-zinc-600">
+          Telefon: <a href="tel:+994XXXXXXXXX" class="underline">+994 XX XXX XX XX</a> ·
+          E-poçt: <a href="mailto:EMAIL@DOMAIN" class="underline">EMAIL@DOMAIN</a> ·
+          WhatsApp: <a href="https://wa.me/994XXXXXXXXX" target="_blank" class="underline">Yaz</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-zinc-200 bg-white">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+      <div class="text-sm text-zinc-600">© <span id="y"></span> RTbusiness. Bütün hüquqlar qorunur.</div>
+      <nav class="text-sm text-zinc-600 flex flex-wrap gap-4">
+        <a href="#courses" class="hover:text-black">Kurslar</a>
+        <a href="#about" class="hover:text-black">Haqqımızda</a>
+        <a href="#contact" class="hover:text-black">Əlaqə</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html￼Enter
